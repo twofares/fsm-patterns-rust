@@ -1,3 +1,5 @@
+> This repository has moved. The Rust port now lives in the rust/ folder of twofares/fsm-patterns (git@github.com:twofares/fsm-patterns.git). This copy is kept for the record.
+
 # fsm-patterns-rust
 
 Std-only Rust teaching port of [fsm-patterns](../fsm-patterns). Classical finite-state
